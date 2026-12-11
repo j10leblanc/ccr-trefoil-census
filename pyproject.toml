@@ -1,0 +1,16 @@
+[project]
+name = "ccr-trefoil-census"
+version = "0.1.0"
+description = "Complete census of 24-step trefoils on Z^3 and tests of the three-sector reading in Causal Capacity Relativity §16.2"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.22", "matplotlib>=3.5"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["ccr_trefoil"]
